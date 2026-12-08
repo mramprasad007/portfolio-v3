@@ -232,7 +232,8 @@ Honors & Awards
 
 Education 
 
-* St. Joseph's College Of Engineering: Bachelor of Engineering (BE) 
+* BITS Pilani: Master of Technology (M.Tech) in Artificial Intelligence & Machine Learning (2025 – Present)
+* St. Joseph's College Of Engineering: Bachelor of Engineering (BE) (2011 – 2015)
 
 
 
