@@ -1,29 +1,150 @@
-document.addEventListener('DOMContentLoaded',()=>{
-const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,$=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+document.addEventListener('DOMContentLoaded', () => {
+    // ------------------------------------
+    // Normal / Developer mode switch (choice is remembered)
+    // ------------------------------------
+    document.querySelectorAll('[data-mode]').forEach(link => {
+        link.addEventListener('click', () => {
+            try { localStorage.setItem('rp-mode', link.dataset.mode); } catch (e) {}
+        });
+    });
 
-// Reveal sections as they scroll into view
-const io=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}},{threshold:.15});
-$$('.rv').forEach((el,i)=>{if(RM)el.classList.add('in');else{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)}});
-const roles=['design cloud-native systems on Azure and AWS','build web apps with React, Angular, Node.js and .NET 8','ship GenAI and agentic AI MVPs','automate delivery with GitHub Actions and Terraform'];
-for(const el of $$('.rot')){if(RM){el.textContent=roles[0];continue}let i=0,j=0,d=false;const t=()=>{const w=roles[i];el.textContent=w.slice(0,j);
- if(!d&&j<w.length){j++;setTimeout(t,40)}else if(!d){d=true;setTimeout(t,1600)}else if(j>0){j--;setTimeout(t,15)}else{d=false;i=(i+1)%roles.length;setTimeout(t,250)}};t()}
-const ns=$$('.node'),cards=$$('.ninfo');let auto=0,user=false;
-const show=i=>{ns.forEach(n=>n.classList.toggle('on',+n.dataset.i===i));cards.forEach(c=>c.hidden=+c.dataset.i!==i)};
-ns.forEach(n=>{const go=()=>{user=true;show(+n.dataset.i)};n.addEventListener('click',go);n.addEventListener('mouseenter',go);n.addEventListener('focus',go);
- n.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();go()}})});
-show(0);if(!RM)setInterval(()=>{if(user)return;auto=(auto+1)%ns.length;show(auto)},2600);
-const cio=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){cio.unobserve(x.target);const b=x.target,t=b.dataset.to,m=t.match(/\d+/);if(!m||RM)continue;
- const end=+m[0],t0=performance.now(),st=now=>{const p=Math.max(0,Math.min(1,(now-t0)/1200));b.textContent=t.replace(m[0],Math.round(end*(1-Math.pow(1-p,3))));if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)}});
-$$('[data-to]').forEach(b=>cio.observe(b));
+    // ------------------------------------
+    // Intersection Observer for scroll animations
+    // ------------------------------------
+    const observerOptions = {
+        root: null,
+        rootMargin: '0px 0px 80px 0px',
+        threshold: 0.05
+    };
 
-// Contact form: Google Forms submission (same form and fields as before)
-const form=$('#contactForm');
-if(form){const ok=$('#form-success'),bad=$('#form-error'),inv=$('#form-invalid'),btn=$('.submit-btn',form),txt=$('.btn-text',btn),load=$('.btn-loading',btn);
- form.addEventListener('submit',async ev=>{ev.preventDefault();ok.hidden=bad.hidden=inv.hidden=true;
-  const name=$('#cf-name').value.trim(),email=$('#cf-email').value.trim(),subject=$('#cf-subject').value,message=$('#cf-message').value.trim();
-  if(!name||!message||!$('#cf-email').checkValidity()||!email){inv.hidden=false;return}
-  btn.disabled=true;txt.hidden=true;load.hidden=false;
-  const fd=new FormData();fd.append('entry.1009294381',name);fd.append('entry.71951438',email);fd.append('entry.1017560239',subject);fd.append('entry.588135168',message);
-  try{await fetch('https://docs.google.com/forms/d/e/1FAIpQLSdmQWCV9tLxXAgc_9_Tnd4zGb5PCVe5BC39M2ihl5JQwIv3Bw/formResponse',{method:'POST',body:fd,mode:'no-cors'});ok.hidden=false;form.reset()}
-  catch(_){bad.hidden=false}finally{btn.disabled=false;txt.hidden=false;load.hidden=true}})}
+    const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    const animatedElements = document.querySelectorAll('.scroll-anim');
+    animatedElements.forEach(el => observer.observe(el));
+
+    // ------------------------------------
+    // Navbar scroll effect
+    // ------------------------------------
+    const navbar = document.querySelector('.navbar');
+
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            navbar.classList.add('scrolled');
+        } else {
+            navbar.classList.add('scrolled'); // keep it solid feeling, or change according to preference
+            // Actually let's make it toggle
+            navbar.classList.toggle('scrolled', window.scrollY > 50);
+        }
+    });
+
+    // ------------------------------------
+    // Mobile menu toggle
+    // ------------------------------------
+    const mobileToggle = document.querySelector('.mobile-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    const toggleIcon = mobileToggle.querySelector('i');
+
+    mobileToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+        // Swap between hamburger and close icon
+        if (navLinks.classList.contains('active')) {
+            toggleIcon.classList.remove('fa-bars');
+            toggleIcon.classList.add('fa-xmark');
+        } else {
+            toggleIcon.classList.remove('fa-xmark');
+            toggleIcon.classList.add('fa-bars');
+        }
+    });
+
+    // Close menu when a nav link is clicked
+    navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+            toggleIcon.classList.remove('fa-xmark');
+            toggleIcon.classList.add('fa-bars');
+        });
+    });
+
+    // Initialize state
+    if (window.scrollY > 50) navbar.classList.add('scrolled');
+
+    // ------------------------------------
+    // Contact Form — Google Forms submission
+    // ------------------------------------
+    const contactForm = document.getElementById('contactForm');
+    if (contactForm) {
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const name    = document.getElementById('cf-name').value.trim();
+            const email   = document.getElementById('cf-email').value.trim();
+            const subject = document.getElementById('cf-subject').value;
+            const message = document.getElementById('cf-message').value.trim();
+
+            if (!name || !email || !message) return;
+
+            const btn       = contactForm.querySelector('.submit-btn');
+            const btnText   = btn.querySelector('.btn-text');
+            const btnLoad   = btn.querySelector('.btn-loading');
+            const success   = document.getElementById('form-success');
+            const error     = document.getElementById('form-error');
+
+            btn.disabled  = true;
+            btnText.style.display = 'none';
+            btnLoad.style.display = 'inline';
+            success.style.display = 'none';
+            error.style.display   = 'none';
+
+            const formData = new FormData();
+            formData.append('entry.1009294381', name);
+            formData.append('entry.71951438',   email);
+            formData.append('entry.1017560239', subject);
+            formData.append('entry.588135168',  message);
+
+            try {
+                await fetch(
+                    'https://docs.google.com/forms/d/e/1FAIpQLSdmQWCV9tLxXAgc_9_Tnd4zGb5PCVe5BC39M2ihl5JQwIv3Bw/formResponse',
+                    { method: 'POST', body: formData, mode: 'no-cors' }
+                );
+                success.style.display = 'flex';
+                contactForm.reset();
+            } catch {
+                error.style.display = 'flex';
+            } finally {
+                btn.disabled = false;
+                btnText.style.display = 'inline';
+                btnLoad.style.display = 'none';
+            }
+        });
+    }
+
+    // ------------------------------------
+    // Smooth Scrolling for anchor links
+    // ------------------------------------
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            if (targetId === '#') return;
+
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                // Offset for fixed navbar
+                const yOffset = -100;
+                const y = targetElement.getBoundingClientRect().top + window.pageYOffset + yOffset;
+
+                window.scrollTo({
+                    top: y,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
 });
