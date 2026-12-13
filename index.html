@@ -58,7 +58,7 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -124,360 +124,76 @@
 </head>
 
 <body>
-    <!-- Background Animation -->
-    <div class="bg-mesh">
-        <div class="blob blob-1"></div>
-        <div class="blob blob-2"></div>
-        <div class="blob blob-3"></div>
-    </div>
-
-    <!-- Navigation -->
-    <nav class="navbar glass">
-        <div class="nav-content container">
-            <a href="#" class="logo">RP.</a>
-            <div class="nav-links">
-                <a href="#about">About</a>
-                <a href="#expertise">Expertise</a>
-                <a href="#experience">Experience</a>
-                <a href="#skills">Skills</a>
-                <a href="#contact">Contact</a>
-            </div>
-            <div class="mobile-toggle">
-                <i class="fas fa-bars"></i>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <header class="hero container section fade-in">
-        <div class="hero-content">
-            <h2 class="greeting">Hello, I'm</h2>
-            <h1 class="name">Ram Prasad</h1>
-            <h3 class="title">Software Technical Architect @ <span class="optum-brand"> Optum</span></h3>
-            <p class="subtitle">Full-Stack | Cloud | DevOps | AWS Certified (Professional & specialty)</p>
-
-            <div class="social-links">
-                <a href="https://www.linkedin.com/in/ramprasad94" class="social-btn glass" target="_blank"
-                    rel="noopener noreferrer">
-                    <i class="fab fa-linkedin"></i> LinkedIn
-                </a>
-                <a href="https://www.credly.com/users/ramprasad94" class="social-btn glass" target="_blank"
-                    rel="noopener noreferrer">
-                    <i class="fas fa-certificate"></i> Credly
-                </a>
-            </div>
-        </div>
-        <div class="hero-image">
-            <img src="ram-pic.png" alt="Ram Prasad" />
-        </div>
-    </header>
-
-    <!-- About Section -->
-    <section id="about" class="about container section scroll-anim">
-        <div class="section-header">
-            <h2>About Me</h2>
-            <div class="line"></div>
-        </div>
-        <div class="glass card p-large">
-            <p class="summary-text text-light">
-                Software Technical Architect with <strong>10+ years of experience</strong> designing and delivering
-                enterprise-grade, cloud-native solutions on Azure and AWS. I specialize in building scalable
-                architectures, guiding engineering teams, and aligning technology with business strategy.
-            </p>
-        </div>
-    </section>
-
-    <!-- Core Expertise -->
-    <section id="expertise" class="expertise container section scroll-anim">
-        <div class="section-header">
-            <h2>Core Expertise</h2>
-            <div class="line"></div>
-        </div>
-        <div class="grid cards-grid">
-            <div class="glass card hover-up">
-                <div class="icon-wrap"><i class="fas fa-layer-group"></i></div>
-                <h3>App & Arch Design</h3>
-                <p class="text-light">Architected web applications using React, Angular, Node.js, and .NET 8, ensuring
-                    scalability, security, and high performance.</p>
-            </div>
-            <div class="glass card hover-up">
-                <div class="icon-wrap"><i class="fas fa-cloud"></i></div>
-                <h3>Cloud Solutions</h3>
-                <p class="text-light">Designed cloud-native architectures with Azure and AWS, driving cost optimization
-                    and reliability.</p>
-            </div>
-            <div class="glass card hover-up">
-                <div class="icon-wrap"><i class="fas fa-robot"></i></div>
-                <h3>AI Innovation</h3>
-                <p class="text-light">Delivered GenAI & Agentic AI POCs and MVPs, improving workflows, automation, and
-                    decision support.</p>
-            </div>
-            <div class="glass card hover-up">
-                <div class="icon-wrap"><i class="fas fa-network-wired"></i></div>
-                <h3>APIs & Data</h3>
-                <p class="text-light">Built RESTful & event-driven APIs with PostgreSQL, SQL Server, and Data Lakes for
-                    seamless data exchange.</p>
-            </div>
-            <div class="glass card hover-up">
-                <div class="icon-wrap"><i class="fas fa-infinity"></i></div>
-                <h3>DevOps & Auto</h3>
-                <p class="text-light">Directed CI/CD pipelines (GitHub Actions, Terraform, Docker) for automated, secure
-                    deployments.</p>
-            </div>
-            <div class="glass card hover-up">
-                <div class="icon-wrap"><i class="fas fa-users-cog"></i></div>
-                <h3>Leadership</h3>
-                <p class="text-light">Mentored engineers on best practices and cloud security, aligning tech with
-                    enterprise strategy.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Timeline -->
-    <section id="experience" class="experience container section scroll-anim">
-        <div class="section-header">
-            <h2>Experience</h2>
-            <div class="line"></div>
-        </div>
-
-        <div class="timeline">
-            <!-- Optum -->
-            <div class="timeline-item glass card hover-up">
-                <div class="timeline-header">
-                    <div>
-                        <h3 class="role">Software Technical Architect</h3>
-                        <h4 class="company optum-brand">Optum</h4>
-                    </div>
-                    <span class="date highlight">Oct 2023 - Present</span>
-                </div>
-                <ul class="duties text-light">
-                    <li>Designed end-to-end cloud-native architectures on Azure and AWS, covering hosting, data
-                        pipelines, identity/security, and DevOps automation.</li>
-                    <li>Led development of scalable web applications using React, Angular, Node.js, and .NET 8 for
-                        enterprise-grade reliability.</li>
-                    <li>Spearheaded GenAI/Agentic AI MVPs to explore automation, member experience, and data insights.
-                    </li>
-                    <li>Enforced RBAC, row-level security, and governance policies across BI platforms (Power BI,
-                        Superset, Spotfire).</li>
-                    <li>Mentored developers on architecture best practices, cloud security, and performance
-                        optimization.</li>
-                </ul>
-            </div>
-
-            <!-- Innova Solutions -->
-            <div class="timeline-item glass card hover-up">
-                <div class="timeline-header">
-                    <div>
-                        <h3 class="role">Principal Software Engineer</h3>
-                        <h4 class="company">Innova Solutions</h4>
-                    </div>
-                    <span class="date highlight">Jul 2021 - Oct 2023</span>
-                </div>
-                <ul class="duties text-light">
-                    <li>Designed and implemented web applications with React for the frontend and Express/Node.js for
-                        the backend.</li>
-                    <li>Built and consumed RESTful APIs, seamlessly integrated with PostgreSQL to deliver a unified web
-                        portal featuring user management functionality.</li>
-                    <li>Connected BI tools such as Apache Superset and Spotfire to enable interactive analytical
-                        dashboards.</li>
-                    <li>Architected and provisioned AWS CloudFormation stacks to host both UI and API services.</li>
-                    <li>Dockerized React and Node.js applications and deployed them on AWS Elastic Container Service
-                        (Fargate) for scalable and efficient operations.</li>
-                </ul>
-            </div>
-
-            <!-- SquareShift.co -->
-            <div class="timeline-item glass card hover-up">
-                <div class="timeline-header">
-                    <div>
-                        <h3 class="role">Senior Software Development Engineer</h3>
-                        <h4 class="company">SquareShift.co</h4>
-                    </div>
-                    <span class="date highlight">Oct 2020 - Jul 2021</span>
-                </div>
-                <ul class="duties text-light">
-                    <li>Designed and implemented advanced reporting modules in React, integrated with AWS Data Lake to
-                        deliver interactive dashboards enabling comprehensive data analysis.</li>
-                    <li>Managed and optimized AWS Data Lake infrastructure using Athena, Glue, Lambda, API Gateway, S3,
-                        and Spark. Enhanced performance, scalability, and efficiency through continuous improvements and
-                        proactive maintenance.</li>
-                </ul>
-            </div>
-
-            <!-- Coda -->
-            <div class="timeline-item glass card hover-up">
-                <div class="timeline-header">
-                    <div>
-                        <h3 class="role">Software Development Engineer</h3>
-                        <h4 class="company">Coda, a Presidio Cloud Company</h4>
-                    </div>
-                    <span class="date highlight">Dec 2018 - Oct 2020</span>
-                </div>
-                <ul class="duties text-light">
-                    <li>Built a process/workflow management web application with a responsive Angular frontend for
-                        improved usability and efficiency.</li>
-                    <li>Designed and deployed AWS cloud-based architectures to support a GPS IoT tracking application,
-                        ensuring scalability and reliability.</li>
-                    <li>Acted as a subject matter expert in DevOps and automation within AWS, applying architectural
-                        best practices to drive performance optimization and operational excellence.</li>
-                </ul>
-            </div>
-
-            <!-- Infosys -->
-            <div class="timeline-item glass card hover-up">
-                <div class="timeline-header">
-                    <div>
-                        <h3 class="role">Senior System Engineer</h3>
-                        <h4 class="company">Infosys</h4>
-                    </div>
-                    <span class="date highlight">Oct 2015 - Nov 2018</span>
-                </div>
-                <ul class="duties text-light">
-                    <li>Developed and maintained a suite of web and mobile applications using modern frameworks
-                        including Angular, React, Ionic, and React Native, ensuring cross-platform functionality and
-                        seamless user experience.</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills & Certifications -->
-    <section id="skills" class="skills-certs container section scroll-anim">
-        <div class="grid two-col">
-
-            <!-- Skills -->
-            <div class="skills-container">
-                <div class="section-header">
-                    <h2>Technical Skills</h2>
-                    <div class="line"></div>
-                </div>
-                <div class="glass card p-large">
-                    <div class="skill-category">
-                        <h4 class="highlight mb-2">Languages & Frameworks</h4>
-                        <div class="tags">
-                            <span class="tag">JavaScript</span><span class="tag">TypeScript</span>
-                            <span class="tag">React</span><span class="tag">Angular</span>
-                            <span class="tag">Node.js</span><span class="tag">.NET 8</span>
-                            <span class="tag">Python</span>
-                        </div>
-                    </div>
-                    <div class="skill-category">
-                        <h4 class="highlight mb-2">AI & Emerging Tech</h4>
-                        <div class="tags">
-                            <span class="tag">LLMs</span><span class="tag">RAG</span>
-                            <span class="tag">Agentic AI</span><span class="tag">MCP</span>
-                        </div>
-                    </div>
-                    <div class="skill-category">
-                        <h4 class="highlight mb-2">Cloud Platforms</h4>
-                        <div class="tags">
-                            <span class="tag">Azure</span><span class="tag">AWS</span>
-                            <span class="tag">ECS</span><span class="tag">Lambda</span>
-                            <span class="tag">S3</span><span class="tag">Glue</span>
-                            <span class="tag">Athena</span>
-                        </div>
-                    </div>
-                    <div class="skill-category">
-                        <h4 class="highlight mb-2">Databases</h4>
-                        <div class="tags">
-                            <span class="tag">PostgreSQL</span><span class="tag">SQL Server</span>
-                            <span class="tag">MySQL</span><span class="tag">DynamoDB</span>
-                        </div>
-                    </div>
-                    <div class="skill-category">
-                        <h4 class="highlight mb-2">DevOps</h4>
-                        <div class="tags">
-                            <span class="tag">GitHub Actions</span><span class="tag">Terraform</span>
-                            <span class="tag">Docker</span><span class="tag">GitLab CI</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Certs -->
-            <div class="certs-container">
-                <div class="section-header">
-                    <h2>Certifications</h2>
-                    <div class="line"></div>
-                </div>
-                <div class="glass card p-large">
-                    <ul class="cert-list">
-                        <li><i class="fas fa-award text-accent"></i> AWS Certified DevOps Engineer Professional</li>
-                        <li><i class="fas fa-award text-accent"></i> AWS Certified Solutions Architect Professional</li>
-                        <li><i class="fas fa-award text-accent"></i> AWS Certified Solutions Architect Associate</li>
-                        <li><i class="fas fa-award text-accent"></i> AWS Certified Machine Learning Specialty</li>
-                        <li><i class="fas fa-award text-blue"></i> Microsoft Certified: Azure Administrator Associate
-                        </li>
-                    </ul>
-                    <h4 class="highlight mb-2" style="margin-top: 2rem;">Education</h4>
-                    <ul class="cert-list">
-                        <li><i class="fas fa-graduation-cap text-blue"></i> M.Tech in AI &amp; ML — BITS Pilani (2025 – Present)
-                        </li>
-                        <li><i class="fas fa-graduation-cap text-blue"></i> B.E. — St. Joseph's College of Engineering (2011 – 2015)
-                        </li>
-                    </ul>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact container section scroll-anim">
-        <div class="section-header">
-            <h2>Contact</h2>
-            <div class="line"></div>
-        </div>
-        <div class="glass card p-large contact-card">
-            <p class="text-light contact-intro">Have a project, opportunity, or question? Drop me a message and I'll get
-                back to you.</p>
-            <form id="contactForm" novalidate>
-                <div class="form-row">
-                    <div class="form-group">
-                        <label for="cf-name">Name</label>
-                        <input type="text" id="cf-name" placeholder="Your name" required />
-                    </div>
-                    <div class="form-group">
-                        <label for="cf-email">Email</label>
-                        <input type="email" id="cf-email" placeholder="your@email.com" required />
-                    </div>
-                </div>
-                <div class="form-group">
-                    <label for="cf-subject">Subject</label>
-                    <select id="cf-subject">
-                        <option value="Job/Hiring Opportunity">Job/Hiring Opportunity</option>
-                        <option value="Project Collaboration">Project Collaboration</option>
-                        <option value="General Inquiry/Feedback">General Inquiry/Feedback</option>
-                        <option value="Media/Press Request">Media/Press Request</option>
-                        <option value="Other">Other</option>
-                    </select>
-                </div>
-                <div class="form-group">
-                    <label for="cf-message">Message</label>
-                    <textarea id="cf-message" rows="5" placeholder="Your message..." required></textarea>
-                </div>
-                <button type="submit" class="submit-btn">
-                    <span class="btn-text"><i class="fas fa-paper-plane"></i> Send Message</span>
-                    <span class="btn-loading" style="display:none;"><i class="fas fa-spinner fa-spin"></i>
-                        Sending...</span>
-                </button>
-                <div id="form-success" class="form-success" style="display:none;">
-                    <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
-                </div>
-                <div id="form-error" class="form-error" style="display:none;">
-                    <i class="fas fa-exclamation-circle"></i> Something went wrong. Please try again.
-                </div>
-            </form>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer container glass">
-        <p>&copy; 2026 Ram Prasad &bull; AI-Assisted &bull; Experimentally Driven.</p>
-    </footer>
-
-    <!-- Scripts -->
-    <script src="script.js"></script>
+<header class="nav"><a class="brand" href="#top">ram<b>.</b>prasad<span style="color:var(--mut)">/system</span></a>
+<nav aria-label="Sections"><a href="#overview">overview</a><a href="#history">history</a><a href="#stack">stack</a><a href="#contact">contact</a></nav>
+<span class="status"><i></i>All systems operational</span></header>
+<main class="wrap" id="top">
+<section class="hero" id="overview"><div><span class="lbl">System overview · Chennai, IN</span>
+<h1>Ram Prasad<span>.</span></h1><p class="tag">I design systems. <b>This page is one.</b></p>
+<p class="tag mono" style="font-size:16px;color:var(--mut)">&gt; I <span class="rot"></span></p>
+<p class="sub">Software Technical Architect @ <span class="optum">Optum</span> · Full-Stack | Cloud | DevOps | AWS Certified (Professional &amp; Specialty)</p>
+<div class="btns"><a class="btn go" href="#contact"><i class="fas fa-terminal"></i> POST /hire</a><a class="btn" href="https://www.linkedin.com/in/ramprasad94" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i> LinkedIn</a><a class="btn" href="https://www.credly.com/users/ramprasad94" target="_blank" rel="noopener noreferrer"><i class="fas fa-certificate"></i> Credly</a></div></div>
+<div class="dia"><svg viewBox="0 0 520 520" role="img" aria-labelledby="dt"><title id="dt">Ram Prasad at the centre of six areas of expertise</title>
+<defs><clipPath id="cp"><circle cx="260" cy="260" r="62"/></clipPath><radialGradient id="hg"><stop offset="0" stop-color="#f97316" stop-opacity=".5"/><stop offset="1" stop-color="#f97316" stop-opacity="0"/></radialGradient></defs>
+<circle cx="260" cy="260" r="190" class="orbit"/><circle cx="260" cy="260" r="120" fill="url(#hg)" class="halo"/>
+<path id="e0" class="edge" d="M260,260 L260.0,70.0"/><path id="e1" class="edge" d="M260,260 L424.5,165.0"/><path id="e2" class="edge" d="M260,260 L424.5,355.0"/><path id="e3" class="edge" d="M260,260 L260.0,450.0"/><path id="e4" class="edge" d="M260,260 L95.5,355.0"/><path id="e5" class="edge" d="M260,260 L95.5,165.0"/><circle r="4" class="pk"><animateMotion dur="2.40s" repeatCount="indefinite" begin="0.0s"><mpath href="#e0"/></animateMotion></circle><circle r="3" class="pk b"><animateMotion dur="3.10s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" begin="1.0s"><mpath href="#e0"/></animateMotion></circle><circle r="4" class="pk"><animateMotion dur="2.75s" repeatCount="indefinite" begin="0.4s"><mpath href="#e1"/></animateMotion></circle><circle r="3" class="pk b"><animateMotion dur="3.40s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" begin="1.3s"><mpath href="#e1"/></animateMotion></circle><circle r="4" class="pk"><animateMotion dur="3.10s" repeatCount="indefinite" begin="0.8s"><mpath href="#e2"/></animateMotion></circle><circle r="3" class="pk b"><animateMotion dur="3.70s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" begin="1.6s"><mpath href="#e2"/></animateMotion></circle><circle r="4" class="pk"><animateMotion dur="3.45s" repeatCount="indefinite" begin="1.2s"><mpath href="#e3"/></animateMotion></circle><circle r="3" class="pk b"><animateMotion dur="4.00s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" begin="1.9s"><mpath href="#e3"/></animateMotion></circle><circle r="4" class="pk"><animateMotion dur="3.80s" repeatCount="indefinite" begin="1.6s"><mpath href="#e4"/></animateMotion></circle><circle r="3" class="pk b"><animateMotion dur="4.30s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" begin="2.2s"><mpath href="#e4"/></animateMotion></circle><circle r="4" class="pk"><animateMotion dur="4.15s" repeatCount="indefinite" begin="2.0s"><mpath href="#e5"/></animateMotion></circle><circle r="3" class="pk b"><animateMotion dur="4.60s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" begin="2.5s"><mpath href="#e5"/></animateMotion></circle>
+<circle cx="260" cy="260" r="68" class="core"/><image href="ram-pic-square.jpg" x="198" y="198" width="124" height="124" clip-path="url(#cp)" preserveAspectRatio="xMidYMid slice"/>
+<g class="node" tabindex="0" role="button" aria-label="App & Arch Design" data-i="0" transform="translate(260.0,70.0)"><circle r="38" class="nbg"/><circle r="38" class="nring"/><text y="5" class="nl">Frontend</text></g><g class="node" tabindex="0" role="button" aria-label="Cloud Solutions" data-i="1" transform="translate(424.5,165.0)"><circle r="38" class="nbg"/><circle r="38" class="nring"/><text y="5" class="nl">Cloud</text></g><g class="node" tabindex="0" role="button" aria-label="AI Innovation" data-i="2" transform="translate(424.5,355.0)"><circle r="38" class="nbg"/><circle r="38" class="nring"/><text y="5" class="nl">AI</text></g><g class="node" tabindex="0" role="button" aria-label="APIs & Data" data-i="3" transform="translate(260.0,450.0)"><circle r="38" class="nbg"/><circle r="38" class="nring"/><text y="5" class="nl">APIs & Data</text></g><g class="node" tabindex="0" role="button" aria-label="DevOps & Automation" data-i="4" transform="translate(95.5,355.0)"><circle r="38" class="nbg"/><circle r="38" class="nring"/><text y="5" class="nl">DevOps</text></g><g class="node" tabindex="0" role="button" aria-label="Leadership" data-i="5" transform="translate(95.5,165.0)"><circle r="38" class="nbg"/><circle r="38" class="nring"/><text y="5" class="nl">Leadership</text></g></svg><div class="ncard" aria-live="polite"><div class="ninfo" data-i="0"><b>App & Arch Design</b><p>Architected web applications using React, Angular, Node.js, and .NET 8, ensuring scalability, security, and high performance.</p></div><div class="ninfo" data-i="1" hidden><b>Cloud Solutions</b><p>Designed cloud-native architectures with Azure and AWS, driving cost optimization and reliability.</p></div><div class="ninfo" data-i="2" hidden><b>AI Innovation</b><p>Delivered GenAI & Agentic AI POCs and MVPs, improving workflows, automation, and decision support.</p></div><div class="ninfo" data-i="3" hidden><b>APIs & Data</b><p>Built RESTful & event-driven APIs with PostgreSQL, SQL Server, and Data Lakes for seamless data exchange.</p></div><div class="ninfo" data-i="4" hidden><b>DevOps & Automation</b><p>Directed CI/CD pipelines (GitHub Actions, Terraform, Docker) for automated, secure deployments.</p></div><div class="ninfo" data-i="5" hidden><b>Leadership</b><p>Mentored engineers on best practices and cloud security, aligning tech with enterprise strategy.</p></div><span class="hint">Tap a service to inspect it</span></div></div></section>
+<section class="sec" id="about"><div class="sh"><h2>README.md</h2><span class="mono">// about the architect</span></div>
+<div class="about"><p class="rv">Software Technical Architect with <strong>10+ years of experience</strong> designing and delivering enterprise-grade, cloud-native solutions on Azure and AWS. I specialize in building scalable architectures, guiding engineering teams, and aligning technology with business strategy.</p><div class="mets"><div class="met rv"><span class="mk">uptime</span><b data-to="10+">10+</b><span>years shipping software</span><svg viewBox="0 0 100 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0,20 L12,16 L24,18 L36,10 L48,13 L60,7 L72,9 L84,4 L100,2"/></svg></div><div class="met rv"><span class="mk">certs</span><b data-to="5">5</b><span>cloud certifications</span><svg viewBox="0 0 100 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0,20 L12,16 L24,18 L36,10 L48,13 L60,7 L72,9 L84,4 L100,2"/></svg></div><div class="met rv"><span class="mk">regions</span><b data-to="2">2</b><span>clouds: Azure and AWS</span><svg viewBox="0 0 100 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0,20 L12,16 L24,18 L36,10 L48,13 L60,7 L72,9 L84,4 L100,2"/></svg></div><div class="met rv"><span class="mk">services</span><b data-to="6">6</b><span>areas of expertise</span><svg viewBox="0 0 100 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0,20 L12,16 L24,18 L36,10 L48,13 L60,7 L72,9 L84,4 L100,2"/></svg></div></div></div></section>
+<section class="sec" id="history"><div class="sh"><h2>Deployment history</h2><span class="mono">$ git log --graph career</span></div>
+<div class="term rv"><div class="bar"><i></i><i></i><i></i>career.git · main</div><div class="log"><details class="cm rv" open><summary><span class="gdot"></span><span class="hash">0de20ec</span><span class="ref">HEAD → main</span><span class="msg"><b>feat:</b> Software Technical Architect @ <span class="optum">Optum</span></span><span class="when">Oct 2023 – Present</span></summary><ul><li>Designed end-to-end cloud-native architectures on Azure and AWS, covering hosting, data pipelines, identity/security, and DevOps automation.</li><li>Led development of scalable web applications using React, Angular, Node.js, and .NET 8 for enterprise-grade reliability.</li><li>Spearheaded GenAI/Agentic AI MVPs to explore automation, member experience, and data insights.</li><li>Enforced RBAC, row-level security, and governance policies across BI platforms (Power BI, Superset, Spotfire).</li><li>Mentored developers on architecture best practices, cloud security, and performance optimization.</li></ul></details><details class="cm rv"><summary><span class="gdot"></span><span class="hash">63a0982</span><span class="msg"><b>feat:</b> Principal Software Engineer @ <span class="co">Innova Solutions</span></span><span class="when">Jul 2021 – Oct 2023</span></summary><ul><li>Designed and implemented web applications with React for the frontend and Express/Node.js for the backend.</li><li>Built and consumed RESTful APIs, integrated with PostgreSQL to deliver a unified web portal featuring user management.</li><li>Connected BI tools such as Apache Superset and Spotfire to enable interactive analytical dashboards.</li><li>Architected and provisioned AWS CloudFormation stacks to host both UI and API services.</li><li>Dockerized React and Node.js applications and deployed them on AWS ECS (Fargate).</li></ul></details><details class="cm rv"><summary><span class="gdot"></span><span class="hash">99c00f4</span><span class="msg"><b>feat:</b> Senior Software Development Engineer @ <span class="co">SquareShift.co</span></span><span class="when">Oct 2020 – Jul 2021</span></summary><ul><li>Designed and implemented advanced reporting modules in React, integrated with an AWS Data Lake for interactive dashboards.</li><li>Managed and optimized AWS Data Lake infrastructure using Athena, Glue, Lambda, API Gateway, S3, and Spark.</li></ul></details><details class="cm rv"><summary><span class="gdot"></span><span class="hash">56d5023</span><span class="msg"><b>feat:</b> Software Development Engineer @ <span class="co">Coda, a Presidio Cloud Company</span></span><span class="when">Dec 2018 – Oct 2020</span></summary><ul><li>Built a process/workflow management web application with a responsive Angular frontend.</li><li>Designed and deployed AWS cloud architectures to support a GPS IoT tracking application.</li><li>Acted as a subject matter expert in DevOps and automation within AWS.</li></ul></details><details class="cm rv"><summary><span class="gdot"></span><span class="hash">4b8b590</span><span class="msg"><b>feat:</b> Senior System Engineer @ <span class="co">Infosys</span></span><span class="when">Oct 2015 – Nov 2018</span></summary><ul><li>Developed and maintained web and mobile applications using Angular, React, Ionic, and React Native.</li></ul></details></div></div></section>
+<section class="sec" id="stack"><div class="sh"><h2>Stack &amp; health checks</h2><span class="mono">// dependencies and certifications</span></div>
+<div class="two"><div class="term rv"><div class="bar"><i></i><i></i><i></i>stack.yaml</div><pre class="code"><span class="c"># what I build with</span>
+<span class="k">languages_frameworks:</span>
+  <span class="d">-</span> <span class="s">JavaScript</span>
+  <span class="d">-</span> <span class="s">TypeScript</span>
+  <span class="d">-</span> <span class="s">React</span>
+  <span class="d">-</span> <span class="s">Angular</span>
+  <span class="d">-</span> <span class="s">Node.js</span>
+  <span class="d">-</span> <span class="s">.NET 8</span>
+  <span class="d">-</span> <span class="s">Python</span>
+<span class="k">ai_emerging_tech:</span>
+  <span class="d">-</span> <span class="s">LLMs</span>
+  <span class="d">-</span> <span class="s">RAG</span>
+  <span class="d">-</span> <span class="s">Agentic AI</span>
+  <span class="d">-</span> <span class="s">MCP</span>
+<span class="k">cloud_platforms:</span>
+  <span class="d">-</span> <span class="s">Azure</span>
+  <span class="d">-</span> <span class="s">AWS</span>
+  <span class="d">-</span> <span class="s">ECS</span>
+  <span class="d">-</span> <span class="s">Lambda</span>
+  <span class="d">-</span> <span class="s">S3</span>
+  <span class="d">-</span> <span class="s">Glue</span>
+  <span class="d">-</span> <span class="s">Athena</span>
+<span class="k">databases:</span>
+  <span class="d">-</span> <span class="s">PostgreSQL</span>
+  <span class="d">-</span> <span class="s">SQL Server</span>
+  <span class="d">-</span> <span class="s">MySQL</span>
+  <span class="d">-</span> <span class="s">DynamoDB</span>
+<span class="k">devops:</span>
+  <span class="d">-</span> <span class="s">GitHub Actions</span>
+  <span class="d">-</span> <span class="s">Terraform</span>
+  <span class="d">-</span> <span class="s">Docker</span>
+  <span class="d">-</span> <span class="s">GitLab CI</span>
+</pre></div>
+<div class="term rv"><div class="bar"><i></i><i></i><i></i>health --certs</div><ul class="checks"><li class="rv"><span class="ok">✓ passing</span><span>AWS Certified DevOps Engineer Professional</span></li><li class="rv"><span class="ok">✓ passing</span><span>AWS Certified Solutions Architect Professional</span></li><li class="rv"><span class="ok">✓ passing</span><span>AWS Certified Solutions Architect Associate</span></li><li class="rv"><span class="ok">✓ passing</span><span>AWS Certified Machine Learning Specialty</span></li><li class="rv"><span class="ok">✓ passing</span><span>Microsoft Certified: Azure Administrator Associate</span></li><li class="rv"><span class="ok info">● info</span><span>M.Tech in AI &amp; ML, BITS Pilani (2025 – Present)</span></li><li class="rv"><span class="ok info">● info</span><span>B.E., St. Joseph&#x27;s College of Engineering (2011 – 2015)</span></li></ul></div></div></section>
+<section class="sec" id="contact"><div class="req"><div class="rv"><span class="lbl">Open endpoint</span><h2>Send a request.</h2>
+<p>Architecture reviews, cloud migrations, GenAI pilots or a good systems conversation. Responses are handled by a human.</p></div>
+<div class="term api rv"><div class="bar"><i></i><i></i><i></i><b>POST</b>/api/v1/ram/contact</div>
+<form id="contactForm" novalidate>
+<label>Name<input type="text" id="cf-name" autocomplete="name" placeholder="Your name" required></label>
+<label>Email<input type="email" id="cf-email" autocomplete="email" placeholder="you@company.com" required></label>
+<label class="full">Subject<select id="cf-subject">
+<option value="Job/Hiring Opportunity">Job/Hiring Opportunity</option><option value="Project Collaboration">Project Collaboration</option>
+<option value="General Inquiry/Feedback">General Inquiry/Feedback</option><option value="Media/Press Request">Media/Press Request</option><option value="Other">Other</option></select></label>
+<label class="full">Message<textarea id="cf-message" rows="4" placeholder="What are you building?" required></textarea></label>
+<div class="send"><button class="btn go submit-btn" type="submit"><span class="btn-text"><i class="fas fa-paper-plane"></i> Send request</span><span class="btn-loading" hidden><i class="fas fa-spinner fa-spin"></i> Sending...</span></button>
+<p id="form-success" class="fnote" role="status" hidden>201 Created · Message sent! I'll get back to you soon.</p>
+<p id="form-error" class="fnote err" role="alert" hidden>500 · Something went wrong. Please try again.</p>
+<p id="form-invalid" class="fnote err" role="alert" hidden>400 · Please fill in your name, a valid email and a message.</p></div></form></div></div></section>
+</main><footer class="foot">© 2026 Ram Prasad · AI-assisted · Rendered in Chennai · p99 latency: one filter coffee</footer>
+<script src="script.js"></script>
 </body>
 
 </html>
