@@ -1,11 +1,18 @@
+// Normal / Developer mode switch: remember the choice and send a GA4 "mode_switch" event before leaving
+function rpModeSwitch(link,e){
+  var to=link.dataset.mode;try{localStorage.setItem('rp-mode',to)}catch(x){}
+  if(typeof window.gtag!=='function'||e.metaKey||e.ctrlKey||e.shiftKey||e.button===1)return;
+  e.preventDefault();var href=link.href,went=false;function go(){if(!went){went=true;location.href=href}}
+  window.gtag('event','mode_switch',{to_mode:to==='dev'?'developer':'normal',from_page:location.pathname,transport_type:'beacon',event_callback:go});
+  setTimeout(go,800);
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     // ------------------------------------
     // Normal / Developer mode switch (choice is remembered)
     // ------------------------------------
     document.querySelectorAll('[data-mode]').forEach(link => {
-        link.addEventListener('click', () => {
-            try { localStorage.setItem('rp-mode', link.dataset.mode); } catch (e) {}
-        });
+        link.addEventListener('click', e => rpModeSwitch(link, e));
     });
 
     // ------------------------------------
