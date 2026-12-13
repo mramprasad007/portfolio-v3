@@ -2,6 +2,7 @@
 <html lang="en">
 
 <head>
+    <script>try{var m={dev:'developer',developer:'developer'}[localStorage.getItem('rp-mode')];if(m)location.replace('/mode/'+m+'/')}catch(e){}</script>
     <!-- Charset -->
     <meta charset="UTF-8">
 
@@ -47,12 +48,12 @@
     <meta name="twitter:image" content="https://ramprasad.dev/og-image.png">
 
     <!-- Favicons -->
-    <link rel="icon" href="/favicons/favicon.ico" sizes="48x48">
-    <link rel="icon" href="/favicons/favicon.svg" type="image/svg+xml">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicons/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicons/favicon-16x16.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/favicons/apple-touch-icon.png">
-    <link rel="manifest" href="/favicons/site.webmanifest">
+    <link rel="icon" href="/favicons/favicon.ico?v=2" sizes="48x48">
+    <link rel="icon" href="/favicons/favicon.svg?v=2" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicons/favicon-32x32.png?v=2">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicons/favicon-16x16.png?v=2">
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicons/apple-touch-icon.png?v=2">
+    <link rel="manifest" href="/favicons/site.webmanifest?v=2">
     <meta name="theme-color" content="#f97316">
 
     <!-- Fonts -->
@@ -64,7 +65,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=8">
 
     <!-- Person Schema -->
     <script type="application/ld+json">
@@ -142,6 +143,7 @@
                 <a href="#skills">Skills</a>
                 <a href="#contact">Contact</a>
             </div>
+            <a href="/mode/developer/" class="mode-switch" data-mode="developer" title="Switch to the developer (system design) view"><i class="fas fa-terminal"></i><span> Developer mode</span></a>
             <div class="mobile-toggle">
                 <i class="fas fa-bars"></i>
             </div>
@@ -477,7 +479,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script src="script.js"></script>
+    <script src="script.js?v=8"></script>
 </body>
 
 </html>
