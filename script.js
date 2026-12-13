@@ -13,7 +13,7 @@ ns.forEach(n=>{const go=()=>{user=true;show(+n.dataset.i)};n.addEventListener('c
  n.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();go()}})});
 show(0);if(!RM)setInterval(()=>{if(user)return;auto=(auto+1)%ns.length;show(auto)},2600);
 const cio=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){cio.unobserve(x.target);const b=x.target,t=b.dataset.to,m=t.match(/\d+/);if(!m||RM)continue;
- const end=+m[0],t0=performance.now(),st=now=>{const p=Math.min(1,(now-t0)/1200);b.textContent=t.replace(m[0],Math.round(end*(1-Math.pow(1-p,3))));if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)}});
+ const end=+m[0],t0=performance.now(),st=now=>{const p=Math.max(0,Math.min(1,(now-t0)/1200));b.textContent=t.replace(m[0],Math.round(end*(1-Math.pow(1-p,3))));if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)}});
 $$('[data-to]').forEach(b=>cio.observe(b));
 
 // Contact form: Google Forms submission (same form and fields as before)
