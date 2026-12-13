@@ -2,7 +2,7 @@ function rpModeSwitch(link,e){
   var to=link.dataset.mode;try{localStorage.setItem('rp-mode',to)}catch(x){}
   if(typeof window.gtag!=='function'||e.metaKey||e.ctrlKey||e.shiftKey||e.button===1)return;
   e.preventDefault();var href=link.href,went=false;function go(){if(!went){went=true;location.href=href}}
-  window.gtag('event','mode_switch',{to_mode:to==='dev'?'developer':'normal',from_page:location.pathname,transport_type:'beacon',event_callback:go});
+  window.gtag('event','mode_switch',{to_mode:to,from_page:location.pathname,transport_type:'beacon',event_callback:go});
   setTimeout(go,800);
 }
 document.querySelectorAll('[data-mode]').forEach(function(a){a.addEventListener('click',function(e){rpModeSwitch(a,e)})});
