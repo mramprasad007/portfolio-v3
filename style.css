@@ -17,8 +17,9 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-grad
 .hero h1{font:700 clamp(52px,7vw,92px)/.95 'Space Grotesk',sans-serif;letter-spacing:-.04em;margin:14px 0 18px}
 .hero h1 span{color:var(--o)}
 .hero .tag{font-size:clamp(20px,2.2vw,26px);margin:0 0 14px;color:#cbd5e1}.hero .tag b{color:var(--ink)}
-.hero .sub{color:var(--mut);margin:0 0 28px;font-size:15px}
-.hero .typer{font-size:16px;color:var(--mut);min-height:3.2em;margin:0 0 10px}
+.hero .role{font:600 clamp(22px,2.6vw,30px)/1.25 'Space Grotesk',sans-serif;color:var(--ink);margin:0 0 10px;padding-left:14px;border-left:3px solid var(--o);letter-spacing:-.01em}.hero .role .at{color:var(--mut);font-weight:500}
+.hero .sub{color:var(--mut);margin:0 0 22px;padding-left:17px;font-size:15px}
+.hero .typer{font-size:16px;color:#cbd5e1;min-height:3.2em;margin:0 0 28px}
 .rot::after{content:"▍";color:var(--o);animation:bl 1s steps(1) infinite}
 .btns{display:flex;gap:12px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 20px;border-radius:10px;text-decoration:none;font-weight:600;border:1px solid var(--line);background:var(--panel);transition:transform .2s,border-color .2s}
